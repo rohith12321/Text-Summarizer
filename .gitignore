@@ -1,0 +1,7 @@
+.venv/
+Models/
+.gradio/
+__pycache__/
+*.pyc
+.env
+.vscode/
